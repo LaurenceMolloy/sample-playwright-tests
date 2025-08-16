@@ -1,9 +1,9 @@
-- Start Page Check: ??? hours
-- Login Popup Appears: ??? hours
-- Missing Credential: ??? hours
-- Invalid Email Format: ??? hours
-- Incorrect Credentials – Popup: ??? hours
-- Incorrect Password – Attempt Counter: ??? hours
-- Counter Increases: ??? hours
-- Account Lockout: ??? hours
-- Subsequent Login Attempt After Account Lockout: ??? hours
+- Start Page Check: 1 hour (includes messing around to learn how playwright works)
+- Login Popup Appears: 1.5 hours
+- Missing Credential: 0.25 hours
+- Invalid Email Format: 0.1 hours
+- Incorrect Credentials – Popup: 1 hour
+- Incorrect Password – Attempt Counter: 0.5 hours
+- Counter Increases: 1.25 hours
+- Account Lockout: 0.25 hours
+- Subsequent Login Attempt After Account Lockout: 0.5 hours
